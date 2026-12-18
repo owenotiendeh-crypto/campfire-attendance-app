@@ -1,0 +1,90 @@
+
+body {
+  background-color:skyblue ;
+}
+
+/* Form layout and spacing */
+form {
+  width: 350px;
+  margin: 20px auto;
+  padding: 25px;
+  background-color: white;
+  border-radius: 8px;
+}
+
+label {
+  font-size: 18px;
+  font-weight: bold;
+  background-color:lightgreen ;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+  font-size: 50px;
+  font-family:  times new roman;
+}
+
+/* fname is an id, so we start with # first,
+    then id_name, hence #id_name*
+       */
+#first_name{
+  background-color:lightgrey ;
+  border: 5px solid;
+  border-color: black;
+  color: black;
+  font-size: 20px;
+  font-family:  verdana;
+}
+
+#last_name{
+  background-color:lightgrey ;
+  border: 5px solid;
+  border-color: black;
+  color: black;
+  font-size: 20px;
+  font-family:  verdana;
+}
+
+#gender{
+  background-color:lightgrey ;
+  border: 5px solid ;
+  border-color: black;
+  font-size: 20px;
+  width: 280px; 
+  font-family:  "Times New Roman";
+}
+
+#age_group{
+  background-color:lightgrey ;
+  border: 5px solid ;
+  border-color: black;
+  font-size: 20px;
+  font-family:  verdana;
+  width: 290px;                   /* Makes the boxes wider */
+  padding: 12px;                  /* Increases height/inner spacing */
+  border-radius: 5px;
+}
+
+#phone_number{
+  background-color:lightgrey ;
+  border: 5px solid black;
+  border-color: black;
+  font-size: 20px;
+  font-family:  verdana;
+  width: 260px;                   /* Makes the boxes wider */
+  padding: 12px;                  /* Increases height/inner spacing */
+  border-radius: 5px;
+}
+
+button {
+   border: 5px solid;
+   display: block;
+   margin: 20px auto;
+   width: 200px;
+   padding: 14px;
+   border: thick solid black;
+   font-size: 20px;
+   background-color: lightgrey;
+   font-family: verdana;
+}

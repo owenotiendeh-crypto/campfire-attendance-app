@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+ <html lang="en">
+   
+   <head>
+       <title>Modern Day Campfire Singles Attendance</title>
+       <link rel="stylesheet" href="Campfire_css.css">
+       <script src="campfire_js.js"></script>
+   </head>
+   
+   <body>
+       <!--Form Heading-->
+          <h1>Modern Day Campfire Singles Attendance</h1> 
+  
+       <!-- action="#" : specifies where to send the form data (# means stay on this page) -->
+         <!-- method="POST" : sends the form data securely in the background -->
+
+     <form action="campfire_php.php" method="POST">
+
+       <!--small note:label for == input name and id-->
+       
+    <!-- field1 = first_name-->
+       <label for="first_name">First Name:</label><br>
+       <input type="text"
+              id="first_name"
+              name="first_name"  required><br><br>
+        
+    <!-- field2 = last_name-->
+       <label for="last_name">Second Name:</label><br>
+       <input type="text"
+              id="last_name"
+              name="last_name"  required><br><br>
+       
+
+   <!-- field3 = gender. select one among the given choices-->
+     <!-- add <option value="">-- Select Gender --</option>
+          to give out a  blank first option so the user must choose-->
+
+       <label for = "gender">Gender:</label><br>
+       <select id="gender" name="gender">
+          <option value=""> Select Gender </option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+       </select ><br><br>
+  
+  <!-- field4 = age_group. select one among the given choices-->
+    <!-- add <option value="">-- Select Age Group --</option>
+          to give out a blank first option so the user must choose-->
+
+       <label for = "age_group">Age group:</label><br>
+       <select id="age_group" name="age_group">
+          <option value=""> Select Age Group </option>
+          <option value="28-35">28-35</option>
+          <option value="36-45">36-45</option>
+          <option value="46-55">46-55</option>
+          <option value="above 56">Above 56</option>
+       </select ><br><br>
+  
+    <!-- field5 = phone_number-->
+       <label for="phone_number">Phone Number:</label><br>       
+       <input type= "tel"
+              id="phone_number"
+              name="phone_number"required><br><br>   
+       
+       <!-- submit button-->
+     <button type="submit">Submit</button><br><br>
+     
+    </form>
+  
+  </body>
+</html>
